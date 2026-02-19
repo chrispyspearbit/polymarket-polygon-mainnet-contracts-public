@@ -1,0 +1,7 @@
+{
+  "address": "0x3a3bd7bb9528e159577f7c2e685cc81a765002e2",
+  "chainid": 137,
+  "rpc": "https://polygon.publicnode.com",
+  "bytecode_len_bytes": 4914,
+  "bytecode_keccak256": "0x99c62168488983e6ac023c62a6dca53acc7e8e902849fb72a9b08f29545dc474"
+}
